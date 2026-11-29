@@ -1,4 +1,4 @@
-# unitwise
+# UnitWise
 
 Turns a syllabus unit into a ready-to-use teaching plan. Search for a topic, confirm the matched unit, and get hour-by-hour planning, teaching methods, lab work, student support and assessment.
 
